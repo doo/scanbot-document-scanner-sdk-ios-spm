@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
     name: "ScanbotDocumentScannerSDK",
     platforms: [
-        .iOS(.v13),
+        .iOS("15.0"),
     ],
     products: [
         .library(
@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ScanbotDocumentScannerSDK",
-            url: "https://download.scanbot.io/document-scanner-sdk/ios/pre/xcframeworks/RC3/scanbot-ios-document-scanner-sdk-xcframework-9.0.3.zip",
-            checksum: "faf705a1d01b522c05a90ffcced4eee4c773837e8cffc9f3c953e0d0f2a46a32"
+            url: "https://download.scanbot.io/document-scanner-sdk/ios/pre/xcframeworks/Beta1/scanbot-ios-document-scanner-sdk-xcframework-10.0.2.zip",
+            checksum: "f184d6ca55f463f04804d5998d094adc225b939de214588272c0e7e0890b117e"
         ),
     ]
 )
